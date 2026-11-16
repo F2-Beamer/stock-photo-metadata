@@ -88,7 +88,7 @@ Zwei Dateien im Ordner der Bilder, UTF-8. Anführungszeichen nur dort, wo ein Fe
 - Keine Keywords, die nur Trends oder Suchbegriffe sind, aber nicht zum Bild passen.
 - Keine Keyword-Wiederholungen und keine Wörter wie "best", "beautiful", "amazing".
 - Zeichenlimits strikt einhalten, nach dem Schreiben zählen.
-- Keywords: etwa 30 pro Bild. Shutterstock lehnt einzelne Keywords ab. Der Nutzer meldet sie, sie stehen dann in `platform-rules.md` unter "Abgelehnte Keywords". Solche Begriffe nie wieder verwenden.
+- Keywords: Adobe max. 49, Shutterstock max. 50 pro Bild. Die Grenze ausschöpfen, wichtigste zuerst. Shutterstock lehnt einzelne Keywords ab. Der Nutzer meldet sie, sie stehen dann in `platform-rules.md` unter "Abgelehnte Keywords". Solche Begriffe nie wieder verwenden.
 - Releases nie verschweigen, auch nicht bei Unsicherheit.
 
 ## Häufige Fehler

@@ -1,13 +1,14 @@
 # Plattform-Regeln: Adobe Stock und Shutterstock
 
-Zuletzt aktualisiert: 2026-11-08 (nach erfolgreichen Uploads beider Plattformen)
+Zuletzt aktualisiert: 2026-11-16 (Keyword-Limits vom Nutzer bestätigt)
 
 ## Status
 
 - **Adobe Stock CSV:** verifiziert. Upload mit 19 Bildern funktionierte.
 - **Shutterstock CSV:** verifiziert. Format aus der Shutterstock-Beispieldatei, Upload funktionierte.
 - **Shutterstock Kategorienamen:** in der CSV klein und englisch (siehe Liste unten). Upload mit diesen Namen funktionierte.
-- **Nicht verifiziert:** Shutterstock-Beschreibungslimit (200 Zeichen angenommen), Adobe-Kategorienummern (Liste unten, Stand Trainingswissen), Shutterstock-Keyword-Limit (50 angenommen).
+- **Keyword-Limits:** Adobe max. 49, Shutterstock max. 50 (vom Nutzer bestätigt).
+- **Nicht verifiziert:** Shutterstock-Beschreibungslimit (200 Zeichen angenommen), Adobe-Kategorienummern (Liste unten, Stand Trainingswissen).
 - **Abgelehnte Keywords:** noch unbekannt. Siehe Abschnitt unten.
 
 ## Adobe Stock
@@ -35,7 +36,7 @@ Noch nicht verifiziert: Kategorie-Nummern. Das "?"-Symbol im Upload-Dialog verli
 CSV-Upload, Trennzeichen Komma, Spalten: `Filename,Description,Keywords,Categories,Editorial,Mature content,illustration`
 
 - Description: Limit ungeprüft, 200 Zeichen angenommen.
-- Keywords: Limit ungeprüft, 50 angenommen. In Anführungszeichen.
+- Keywords: max. 50, vom Nutzer bestätigt. In Anführungszeichen.
 - Categories: bis zu zwei, komma-getrennt in Anführungszeichen, klein und englisch, z. B. `"nature,parks/outdoor"`.
 - Editorial, Mature content, illustration: `no`.
 - Keine Release-Spalten im Beispielformat.

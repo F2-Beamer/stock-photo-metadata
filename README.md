@@ -34,7 +34,7 @@ Danach erkennt Claude Code den Skill automatisch, wenn es um Stockfotos, Titel, 
 ## Stand und offene Punkte
 
 - Die CSV-Formate beider Plattformen sind durch erfolgreiche Uploads bestätigt.
-- Nicht verifiziert: Shutterstock-Beschreibungslimit (200 Zeichen angenommen), Shutterstock-Keyword-Limit (50 angenommen) und die Adobe-Kategorienummern (Stand Trainingswissen).
+- Nicht verifiziert: Shutterstock-Beschreibungslimit (200 Zeichen angenommen) und die Adobe-Kategorienummern (Stand Trainingswissen).
 - Abgelehnte Shutterstock-Keywords sind noch nicht gesammelt. Sie werden in `platform-rules.md` ergänzt, sobald sie bekannt sind.
 
 ## Hinweis
